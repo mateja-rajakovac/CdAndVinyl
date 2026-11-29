@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             txtInputType = new TextBox();
             txtInputArtist = new TextBox();
             txtInputTitle = new TextBox();
@@ -42,6 +43,7 @@
             typeDataGridViewTextBoxColumn = new DataGridViewTextBoxColumn();
             mediumBindingSource = new BindingSource(components);
             txtNotice = new Label();
+            delete_bt = new Button();
             ((System.ComponentModel.ISupportInitialize)DataGridCvUi).BeginInit();
             ((System.ComponentModel.ISupportInitialize)mediumBindingSource).BeginInit();
             SuspendLayout();
@@ -70,7 +72,7 @@
             // txtTitle
             // 
             txtTitle.AutoSize = true;
-            txtTitle.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtTitle.Font = new Font("Verdana", 9F, FontStyle.Bold);
             txtTitle.Location = new Point(52, 476);
             txtTitle.Name = "txtTitle";
             txtTitle.Size = new Size(77, 14);
@@ -80,7 +82,7 @@
             // txtArtist
             // 
             txtArtist.AutoSize = true;
-            txtArtist.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtArtist.Font = new Font("Verdana", 9F, FontStyle.Bold);
             txtArtist.Location = new Point(48, 505);
             txtArtist.Name = "txtArtist";
             txtArtist.Size = new Size(84, 14);
@@ -90,7 +92,7 @@
             // txtType
             // 
             txtType.AutoSize = true;
-            txtType.Font = new Font("Verdana", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtType.Font = new Font("Verdana", 9F, FontStyle.Bold);
             txtType.Location = new Point(20, 534);
             txtType.Name = "txtType";
             txtType.Size = new Size(137, 14);
@@ -147,19 +149,33 @@
             // txtNotice
             // 
             txtNotice.AutoSize = true;
-            txtNotice.Font = new Font("Verdana", 9F, FontStyle.Italic, GraphicsUnit.Point, 0);
+            txtNotice.Font = new Font("Verdana", 9F, FontStyle.Italic);
             txtNotice.ForeColor = Color.Red;
             txtNotice.Location = new Point(266, 446);
             txtNotice.Name = "txtNotice";
             txtNotice.Size = new Size(0, 14);
             txtNotice.TabIndex = 9;
             // 
+            // delete_bt
+            // 
+            delete_bt.Font = new Font("Segoe UI Semibold", 12F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
+            delete_bt.ForeColor = Color.Red;
+            delete_bt.Location = new Point(526, 23);
+            delete_bt.Name = "delete_bt";
+            delete_bt.Size = new Size(75, 53);
+            delete_bt.TabIndex = 10;
+            delete_bt.Text = "DELETE LIBARY";
+            delete_bt.UseVisualStyleBackColor = true;
+            delete_bt.Click += delete_bt_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            AutoSize = true;
             BackColor = SystemColors.Highlight;
             ClientSize = new Size(613, 586);
+            Controls.Add(delete_bt);
             Controls.Add(txtNotice);
             Controls.Add(DataGridCvUi);
             Controls.Add(btInput);
@@ -169,6 +185,8 @@
             Controls.Add(txtInputTitle);
             Controls.Add(txtInputArtist);
             Controls.Add(txtInputType);
+            FormBorderStyle = FormBorderStyle.Fixed3D;
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
@@ -193,5 +211,6 @@
         private DataGridViewTextBoxColumn artistDataGridViewTextBoxColumn;
         private DataGridViewTextBoxColumn typeDataGridViewTextBoxColumn;
         private Label txtNotice;
+        private Button delete_bt;
     }
 }

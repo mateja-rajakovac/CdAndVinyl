@@ -6,12 +6,17 @@
     <Nullable>enable</Nullable>
     <UseWindowsForms>true</UseWindowsForms>
     <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationIcon>images__1_-removebg-preview.ico</ApplicationIcon>
   </PropertyGroup>
 
   <ItemGroup>
     <Compile Remove="Files\**" />
     <EmbeddedResource Remove="Files\**" />
     <None Remove="Files\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="images__1_-removebg-preview.ico" />
   </ItemGroup>
 
   <ItemGroup>

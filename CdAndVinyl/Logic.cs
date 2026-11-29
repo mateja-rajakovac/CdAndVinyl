@@ -10,8 +10,8 @@ namespace CdAndVinyl
     public class Logic
     {
         public static List<Medium> collection = new List<Medium>();
-        private static string folder_path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Files");
-        private static string file_path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Files", "jsonSaved.json");
+        public static string folder_path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Files");
+        public static string file_path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Files", "jsonSaved.json");
 
 
         public static bool check_space(string type, string artist, string title)
@@ -92,6 +92,18 @@ namespace CdAndVinyl
             }
 
         }
+
+        public static void delete_file()
+        {
+            if (File.Exists(file_path))
+            {
+                File.Delete(file_path);
+            }
+
+        }
+
+
+
 
 
     }
