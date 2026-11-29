@@ -19,6 +19,5 @@ Eine schlanke Desktop-Anwendung in C# (Windows Forms), mit der ich meine eigene 
 
 ## Geplante Erweiterungen
 Das Projekt wird laufend weiterentwickelt. Als Nächstes stehen an:
-- Speichern und Laden der JSON-Daten in einer lokalen Datei, damit die Sammlung nach dem Schließen erhalten bleibt.
 - Such- und Filterfunktionen sowie das Bearbeiten und Löschen bestehender Einträge.
 - Anbindung an die Spotify API, um Albumdaten automatisch abzugleichen.
