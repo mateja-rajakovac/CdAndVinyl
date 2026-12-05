@@ -1,6 +1,6 @@
 ﻿namespace CdAndVinyl
 {
-    partial class Form1
+    partial class CdAndVinyl
     {
         /// <summary>
         ///  Required designer variable.
@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CdAndVinyl));
             txtInputType = new TextBox();
             txtInputArtist = new TextBox();
             txtInputTitle = new TextBox();
@@ -168,7 +168,7 @@
             delete_bt.UseVisualStyleBackColor = true;
             delete_bt.Click += delete_bt_Click;
             // 
-            // Form1
+            // CdAndVinyl
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
@@ -187,7 +187,7 @@
             Controls.Add(txtInputType);
             FormBorderStyle = FormBorderStyle.Fixed3D;
             Icon = (Icon)resources.GetObject("$this.Icon");
-            Name = "Form1";
+            Name = "CdAndVinyl";
             Text = "Form1";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)DataGridCvUi).EndInit();

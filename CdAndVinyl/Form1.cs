@@ -2,10 +2,10 @@ using System.Text.Json;
 
 namespace CdAndVinyl
 {
-    public partial class Form1 : Form
+    public partial class CdAndVinyl : Form
     {
 
-        public Form1()
+        public CdAndVinyl()
         {
             InitializeComponent();
             Logic.collection = Logic.json_deserialize();
