@@ -59,25 +59,5 @@ namespace CdAndVinyl.Properties {
                 resourceCulture = value;
             }
         }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap _2001__A_Space_Odyssey___0 {
-            get {
-                object obj = ResourceManager.GetObject("2001__A_Space_Odyssey_-_0", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap _6f86c96d_0001_0004_0000_000001456559_w1200_r1_fpx49_fpy71 {
-            get {
-                object obj = ResourceManager.GetObject("6f86c96d-0001-0004-0000-000001456559_w1200_r1_fpx49_fpy71", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
     }
 }
