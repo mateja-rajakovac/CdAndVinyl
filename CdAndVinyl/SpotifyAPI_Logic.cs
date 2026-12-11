@@ -10,23 +10,29 @@ namespace CdAndVinyl
 {
     public class SpotifService
     {
-        string jsontext = File.ReadAllText("appsettings.json");
-        AppSettings data = JsonSerializer.Deserialize<AppSettings>(jsontext);
+        public SpotifService()
+        {
+            var options = new JsonSerializerOptions();
+            options.PropertyNameCaseInsensitive = true;
+            string jsontext = File.ReadAllText("appsettings.json");
+            AppSettings? data = JsonSerializer.Deserialize<AppSettings>(jsontext);
+            
 
-        string clientID = data.Spotify.clientID;
-        string clientSecret = data.Spotify.clientSec;
-        
+            string clientID = data?.SpotifyAPI?.clientID ?? throw new InvalidOperationException("");
+            string clientSecret = data?.SpotifyAPI?.clientSec ?? throw new InvalidOperationException("");
+        }
+
 
     }
 
     public class AppSettings
     {
-        string SpotifyData Spotify { get; set; }
+        public SpotifyData? SpotifyAPI { get; set; }
     }
 
     public class SpotifyData
     {
-        string clientID { get; set; };
-        string clientSec { get; set; }
+        public string? clientID { get; set; }
+        public string? clientSec { get; set; }
     }
 }
